@@ -35,3 +35,26 @@
     </test>
 
 </suite>
+
+<!--
+//for this implementation driver factory should get browsr from testng.xmlinstead config.properties
+//system.getproperty("browser")
+<suite name="CrossBrowserSuite" parallel="tests" thread-count="2">
+
+    <test name="Chrome Tests">
+        <parameter name="browser" value="chrome"/>
+        <packages>
+            <package name="com.arnab.tests"/>
+        </packages>
+    </test>
+
+    <test name="Firefox Tests">
+        <parameter name="browser" value="firefox"/>
+        <packages>
+            <package name="com.arnab.tests"/>
+        </packages>
+    </test>
+
+</suite>
+
+-->
