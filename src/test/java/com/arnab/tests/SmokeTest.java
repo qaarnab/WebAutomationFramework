@@ -6,7 +6,7 @@ import org.testng.annotations.Test;
 
 public class SmokeTest extends BaseTest {
 
-    @Test(groups = {"smoke"})
+    @Test(groups = {"smoke1"})
     public void verifyTitle()
     {
         String title = driver.getCurrentUrl();

@@ -19,7 +19,10 @@
 <suite name="AutomationSuite"
        parallel="classes"
        thread-count="2">
-
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+       <!-- <listener class-name="com.arnab.listeners.TestListener"/> will implement for SS-->
+    </listeners>
     <test name="UI Tests">
 
         <groups>

@@ -5,7 +5,7 @@ import com.arnab.pages.LoginPage;
 import org.testng.annotations.Test;
 
 public class LoginPageTest extends BaseTest {
-    @Test
+    @Test(groups = {"login"})
     public void LoginPageTest()
     {
         LoginPage loginPage = new LoginPage();

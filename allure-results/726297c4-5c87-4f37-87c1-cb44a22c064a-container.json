@@ -1,0 +1,1 @@
+{"uuid":"726297c4-5c87-4f37-87c1-cb44a22c064a","name":"com.arnab.base.BaseTest.setUp","children":["08717c89-6939-42db-aa4c-af2e50df7584"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1770826457210,"stop":1770826462477}],"afters":[],"start":1770826457210,"stop":1770826462477}
