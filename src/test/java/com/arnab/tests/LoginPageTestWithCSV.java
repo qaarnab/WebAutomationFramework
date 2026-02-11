@@ -1,5 +1,4 @@
 package com.arnab.tests;
-
 import com.arnab.base.BaseTest;
 import com.arnab.dataprovider.TestDataProvider;
 import com.arnab.pages.LoginPage;

@@ -9,6 +9,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class CSVUtil {
+
+    private CSVUtil(){
+
+    }
     public static Object[][] getCSVData(String filePath) {
 
         List<Object[]> records = new ArrayList<>();
